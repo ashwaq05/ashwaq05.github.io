@@ -1,0 +1,141 @@
+<!doctype html>
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Ashwaq Hussain Portfolio</title>
+<style>
+/* Layout: single column, generous spacing, projects as stacked entries */
+:root {
+  --bg: #f7f6f2;
+  --surface: #ffffff;
+  --fg: #1d1f24;
+  --muted: #5d6270;
+  --accent: #1f6f5c;
+  --line: #dcdad2;
+  --font-display: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Inter", "Helvetica Neue", Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #14161a; --surface: #1c1f25; --fg: #eceae4; --muted: #a2a7b3; --accent: #5fd0b3; --line: #2e333c;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #14161a; --surface: #1c1f25; --fg: #eceae4; --muted: #a2a7b3; --accent: #5fd0b3; --line: #2e333c;
+  color-scheme: dark;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 16px/1.6 var(--font-body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 2.5rem;
+}
+main { max-width: 760px; margin: 0 auto; display: grid; gap: 2.5rem; }
+h1, h2, h3 { font-family: var(--font-display); line-height: 1.2; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2rem, 6vw, 3rem); }
+h2 { font-size: 1.4rem; margin-bottom: 1rem; }
+h3 { font-size: 1.1rem; }
+p { margin: 0; max-width: 65ch; }
+a { color: var(--accent); }
+.label { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.links { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin-top: 1rem; }
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 1.25rem;
+  display: grid;
+  gap: .5rem;
+  min-width: 0;
+}
+.meta { display: flex; flex-wrap: wrap; gap: .25rem 1rem; color: var(--muted); font-size: .9rem; }
+ul { margin: 0; padding-left: 1.1rem; display: grid; gap: .35rem; }
+.tags { display: flex; flex-wrap: wrap; gap: .4rem; }
+.tags span {
+  font-size: .8rem; padding: .15rem .55rem; border: 1px solid var(--line); border-radius: 999px; color: var(--muted);
+}
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; }
+.stats .card strong { font-family: var(--font-display); font-size: 1.6rem; color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<main>
+  <header>
+    <p class="label">Business Development Associate Internship Portfolio</p>
+    <h1>Mohammed Ashwaq Hussain</h1>
+    <p style="margin-top:.75rem">B.Tech Computer Science student (2023–2027) at SIET, Hyderabad. I build data and AI projects and I care about explaining technical work clearly to people outside the field.</p>
+    <div class="links">
+      <a href="https://github.com/ashwaq05" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/ashwaq-hussain-tech" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:ashu8074444903@gmail.com">Email</a>
+    </div>
+    <p class="meta" style="margin-top:.5rem">Hyderabad, Telangana · +91 8074444903 · English, Hindi, Telugu</p>
+  </header>
+
+  <section class="stats" aria-label="Highlights">
+    <div class="card"><strong>8.52/10</strong><span class="label">CGPA, B.Tech CSE</span></div>
+    <div class="card"><strong>94%</strong><span class="label">Gesture recognition accuracy</span></div>
+    <div class="card"><strong>3rd</strong><span class="label">Prize, college hackathon</span></div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <div style="display:grid;gap:1rem">
+      <article class="card">
+        <h3>AI-Powered Sign Language Translator</h3>
+        <div class="meta"><span>2025</span><span>Python, OpenCV, MediaPipe, TensorFlow, pyttsx3</span></div>
+        <ul>
+          <li>Built a real-time hand-gesture recognition pipeline with 94% accuracy at 28 FPS.</li>
+          <li>Added text-to-speech output so recognized gestures are spoken aloud.</li>
+        </ul>
+        <div class="tags"><span>Computer Vision</span><span>Machine Learning</span><span>Accessibility</span></div>
+      </article>
+      <article class="card">
+        <h3>Healthcare Data Management System</h3>
+        <div class="meta"><span>2024</span><span>MySQL, SQL</span></div>
+        <ul>
+          <li>Designed a normalized relational schema of 7+ tables (1NF–5NF) for patients, doctors, and appointments.</li>
+          <li>Implemented joins, triggers, and DDL/DML operations for data integrity and querying.</li>
+        </ul>
+        <div class="tags"><span>Databases</span><span>SQL</span></div>
+      </article>
+      <article class="card">
+        <h3>Responsive E-commerce UI (Amazon-Inspired)</h3>
+        <div class="meta"><span>2025</span><span>HTML5, CSS3, Font Awesome</span></div>
+        <ul>
+          <li>Built a responsive storefront with a navbar, category browsing, and footer.</li>
+        </ul>
+        <div class="tags"><span>Front-end</span><span>Responsive design</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="tags">
+      <span>Python</span><span>C</span><span>SQL</span><span>Data Structures &amp; Algorithms</span><span>OOP</span>
+      <span>DBMS &amp; Normalization</span><span>Operating Systems</span><span>HTML5</span><span>CSS3</span>
+      <span>Git &amp; GitHub</span><span>Tableau</span><span>Jupyter</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education &amp; Certifications</h2>
+    <div class="card">
+      <h3>B.Tech, Computer Science &amp; Engineering</h3>
+      <p class="meta">SIET, Hyderabad · 2023–2027 · CGPA 8.52/10</p>
+      <p class="meta">Intermediate (MPC), SMVH Hyderabad · 2021–2023 · 72.6%</p>
+      <p class="meta">SSC, VBPS Hyderabad · 2021 · 100%</p>
+      <p style="margin-top:.5rem">Python Data Structures, University of Michigan (Coursera), January 2025</p>
+      <p>3rd Prize, Portfolio Drop Hackathon (cash prize and certificate)</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Interests</h2>
+    <p>Business development, data science, AI and machine learning.</p>
+  </section>
+</main>
